@@ -1,16 +1,33 @@
+#include <algorithm>
 #include <iostream>
+#include <vector>
 
-// TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-int main() {
-    // TIP Press <shortcut actionId="RenameElement"/> when your caret is at the <b>lang</b> variable name to see how CLion can help you rename it.
-    auto lang = "C++";
-    std::cout << "Hello and welcome to " << lang << "!\n";
+using namespace std;
 
-    for (int i = 1; i <= 5; i++) {
-        // TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        std::cout << "i = " << i << std::endl;
+//тип возвращаемого значения название(аргументы, ){}
+struct Node {
+    int data;
+    Node* next;
+};
+
+
+int func(int *mass, int n) {
+    for (int i = 0; i < n; i++) {
+        cout << mass[i] << " ";
     }
+    cout << endl;
+}
+
+int main() {
+    vector<Point> points;
+    //Point *p2 = new Point{11.2, 22.3};
+    Point p1{10.9, 15.5};
+    points.push_back(p1);
+    points.push_back({12.5, 15.5});
+    cout<<points[1].x;
+    //p1.x = 10.9;
+    //p1.y = 15.5;
+    //cout<<p2->x<<" "<<p2->y<<endl;
 
     return 0;
-    // TIP See CLion help at <a href="https://www.jetbrains.com/help/clion/">jetbrains.com/help/clion/</a>. Also, you can try interactive lessons for CLion by selecting 'Help | Learn IDE Features' from the main menu.
 }
